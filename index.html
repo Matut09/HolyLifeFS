@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | HolyLife Funeral Services</title>
+    <style>
+        body { font-family: 'Georgia', serif; margin: 0; color: #333; text-align: center; line-height: 1.6; }
+        
+        /* Shared Navigation */
+        nav { padding: 20px; text-transform: uppercase; font-size: 12px; letter-spacing: 2px; background: #fff; }
+        nav a { margin: 0 15px; text-decoration: none; color: #666; font-weight: bold; }
+        .active { border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+        /* Hero Section */
+        header.home {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            color: white;
+            /* Added rounded corners to match other pages */
+            border-radius: 0 0 40px 40px; 
+        }
+        header.home::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('fotor-upscaler-1771386182235.png');
+            background-size: cover;
+            background-position: center;
+            filter: blur(8px);
+            z-index: -1;
+            transform: scale(1.1);
+        }
+        header.home::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 255, 255, 0.3);
+            z-index: -1;
+        }
+
+        .home-content h1 { font-size: 4rem; margin: 0; color: #444; letter-spacing: 5px; }
+        .blue-text { color: #3a96b8; font-size: 2.5rem; margin: 10px 0 30px 0; letter-spacing: 2px; }
+
+        .btn-black {
+            background: #222;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+            border-radius: 5px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+        .btn-black:hover { background: #444; }
+
+        /* NEW: Quote Section */
+        .quote-section { padding: 80px 20px; max-width: 800px; margin: 0 auto; }
+        .quote-section blockquote { font-style: italic; font-size: 22px; color: #555; border: none; margin: 0; }
+
+        /* NEW: Core Pillars Section */
+        .pillars-section { background: #fdfdfd; padding: 60px 20px; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+        .pillars-grid { display: flex; justify-content: center; gap: 40px; max-width: 1100px; margin: 40px auto; flex-wrap: wrap; }
+        .pillar { flex: 1; min-width: 250px; padding: 20px; }
+        .pillar h3 { font-size: 18px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 15px; }
+        .pillar p { font-size: 14px; color: #777; }
+
+        /* Original: Owners Section */
+        .owners-section { background: #444; color: white; padding: 100px 20px; }
+        .owners-grid { display: flex; justify-content: center; gap: 100px; margin-top: 50px; }
+        
+        /* NEW: Facility Preview Grid */
+        .facility-preview { padding: 80px 20px; background: #fff; }
+        .facility-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1100px; margin: 40px auto; }
+        .facility-item { position: relative; border-radius: 15px; overflow: hidden; height: 300px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-decoration: none; }
+        .facility-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .facility-item:hover img { transform: scale(1.1); }
+        .facility-label { 
+            position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6); 
+            color: white; padding: 15px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; 
+        }
+
+        /* Original: Gallery Section */
+        .gallery { padding: 80px 20px; background: #f9f9f9; }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+        .image-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; }
+
+        /* Original: Location Split */
+        .location-split { display: flex; min-height: 500px; text-align: left; flex-wrap: wrap; }
+        .info-side { flex: 1; padding: 80px; background: #f4f4f4; color: #333; min-width: 300px; }
+        .map-side { flex: 1; min-width: 300px; }
+        .map-side iframe { width: 100%; height: 100%; border: none; min-height: 400px; }
+
+        /* Shared Footer */
+        .footer-info { background-color: #f9f9f9; padding: 80px 20px; border-top: 1px solid #eee; }
+        .quick-actions { margin-bottom: 40px; }
+        .btn-outline { 
+            padding: 12px 30px; border: 1px solid #333; color: #333; text-decoration: none; 
+            font-size: 12px; letter-spacing: 1px; margin: 0 10px; transition: 0.3s;
+        }
+        .btn-outline:hover { background: #333; color: #fff; }
+        .footer-nav { margin-top: 40px; font-size: 11px; letter-spacing: 1px; }
+        .footer-nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Index.html" class="active">HOME</a>
+        <a href="SERVICES.html">SERVICES</a>
+        <a href="CASKETS.html">CASKETS</a>
+        <a href="CHAPEL.html">CHAPEL</a>
+        <a href="ABOUT.html">ABOUT</a>
+        <a href="CONTACT.html">CONTACT</a>
+    </nav>
+
+    <header class="home">
+        <div class="home-content">
+            <h1>HOLYLIFE</h1>
+            <h2 class="blue-text">CHAPEL & FUNERAL SERVICES</h2>
+            <a href="SERVICES.html" class="btn-black">SEE OUR SERVICES</a>
+        </div>
+    </header>
+
+    <section class="quote-section">
+        <blockquote>
+            "In the quiet moments of loss, we provide the strength and serenity your family needs to honor a life well-lived."
+        </blockquote>
+    </section>
+
+    <section class="pillars-section">
+        <h2 style="letter-spacing: 4px; text-transform: uppercase; font-size: 24px;">Our Core Promise</h2>
+        <div class="pillars-grid">
+            <div class="pillar">
+                <h3>24/7 Support</h3>
+                <p>Grief doesn't keep office hours. Our dedicated team is available around the clock to assist you in your time of need.</p>
+            </div>
+            <div class="pillar">
+                <h3>Personalized Care</h3>
+                <p>We tailor every memorial to reflect the unique personality and legacy of your loved one.</p>
+            </div>
+            <div class="pillar">
+                <h3>Flexible  Options</h3>
+                <p>Dignified service shouldn't be a financial burden. We offer clear, honest pricing for all our packages.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="owners-section">
+        <h2 style="letter-spacing: 3px;">MEET THE OWNERS</h2>
+        <div class="owners-grid">
+            <div class="owner">
+                <h4>Melvin Tongol</h4>
+                <p>Licensed Embalmer</p>
+            </div>
+            <div class="owner">
+                <h4>Beverly Tongol</h4>
+                <p>Teacher (retired)</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="facility-preview">
+        <h2 style="letter-spacing: 4px; text-transform: uppercase; font-size: 24px;">Experience Our Space</h2>
+        <div class="facility-grid">
+            <a href="CHAPELROOM.html" class="facility-item">
+                <img src="frontchapel.png" alt="Main Chapel">
+                <div class="facility-label">The Main Chapel</div>
+            </a>
+            <a href="BEDROOM.html" class="facility-item">
+                <img src="bedroom.jpg" alt="Family Room">
+                <div class="facility-label">Private Family Room</div>
+            </a>
+            <a href="CASKETS.html" class="facility-item">
+                <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\CASKETS\casket12.jpeg" alt="Casket Gallery">
+                <div class="facility-label">Casket Gallery</div>
+            </a>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h3 style="letter-spacing: 3px; text-transform: uppercase;">HOLY LIFE GALLERY</h3>
+        <div class="image-grid">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service36.jpeg" alt="Gallery Image 1">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service30.jpeg" alt="Gallery Image 2">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service39.jpeg" alt="Gallery Image 3">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service40.jpeg" alt="Gallery Image 4">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service57.jpeg" alt="Gallery Image 5">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service28.jpeg" alt="Gallery Image 6">
+			<img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service31.jpeg" alt="Gallery Image 7">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service38.jpeg" alt="Gallery Image 8">
+            <img src="WEBSITE PROJECT IMAGES\WEBSITE PROJECT\SERVICES\service59.jpeg" alt="Gallery Image 9">
+        </div>
+    </section>
+
+    <section class="location-split">
+        <div class="info-side">
+            <h2 style="letter-spacing: 2px;">LOCATION & HOURS</h2>
+            <p>New San Jose, Purok 6, 2110<br>Dinalupihan, Bataan</p>
+            <p><strong>MONDAY - SUNDAY</strong><br>Open 24/7</p>
+        </div>
+        <div class="map-side">
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3855.9619830437555!2d120.45854321222065!3d14.88340408557719!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33966733a4653eff%3A0xadd9b0523f24952!2sHolylife%20Chapels%20and%20Funeral%20Services!5e0!3m2!1sen!2sph!4v1773141485327!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <div class="footer-info">
+        <div class="quick-actions">
+            <a href="CONTACT.html" class="btn-outline">INQUIRE NOW</a>
+            <a href="SERVICES.html" class="btn-outline">VIEW PRICE LIST</a>
+        </div>
+
+        <h2 style="font-size: 28px; letter-spacing: 2px;">YOUR COMFORT IS OUR PRIORITY</h2>
+        <p style="color: #888; max-width: 600px; margin: 0 auto; font-size: 13px;">Our dedicated team is here to support you through every step of the process with compassion and professionalism.</p>
+        
+        <div class="footer-nav">
+            <a href="Index.html">HOME</a>
+            <a href="SERVICES.html">SERVICES</a>
+            <a href="CASKETS.html">CASKETS</a>
+            <a href="CHAPEL.html">CHAPEL</a>
+            <a href="ABOUT.html">ABOUT</a>
+            <a href="CONTACT.html">CONTACT</a>
+        </div>
+        <p style="font-size: 14px; font-weight: bold; margin-top: 30px;">HOLYLIFE FUNERAL SERVICES</p>
+        <p style="font-size: 12px; color: #999;">Copyright 2016</p>
+    </div>
+
+</body>
+</html>

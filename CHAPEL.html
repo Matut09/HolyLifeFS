@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Peace Chapel | HolyLife Funeral Services</title>
+    <style>
+        body { font-family: 'Georgia', serif; margin: 0; color: #333; text-align: center; }
+        
+        nav { padding: 20px; text-transform: uppercase; font-size: 12px; letter-spacing: 2px; }
+        nav a { margin: 0 15px; text-decoration: none; color: #666; }
+        .active { border-bottom: 2px solid #333; padding-bottom: 5px; }
+
+        .banner { 
+            background: linear-gradient(135deg, #1a2a3a, #000000); 
+            color: white; padding: 80px 20px; 
+            border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;
+            margin-bottom: 60px;
+        }
+
+        .content-container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        .floorplan-card { 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+            border-radius: 15px; padding: 40px; margin-top: 40px; background: #fff;
+        }
+        img.main-chapel { width: 100%; border-radius: 15px; margin-bottom: 20px; }
+
+        .footer-info { background-color: #f9f9f9; padding: 60px 20px; margin-top: 80px; }
+        .footer-nav { margin-top: 40px; font-size: 11px; letter-spacing: 1px; }
+        .footer-nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Index.html">HOME</a>
+        <a href="SERVICES.html">SERVICES</a>
+        <a href="CASKETS.html">CASKETS</a>
+        <a href="CHAPEL.html" class="active">CHAPEL</a>
+        <a href="ABOUT.html">ABOUT</a>
+        <a href="CONTACT.html">CONTACT</a>
+    </nav>
+
+    <div class="banner">
+        <h1 style="font-size: 45px; letter-spacing: 5px;">HOLYLIFE CHAPEL</h1>
+        <p style="font-style: italic; opacity: 0.8;">A serene environment for honoring loved ones.</p>
+    </div>
+
+    <div class="content-container">
+        <h3>FRONT OF CHAPEL</h3>
+        <img src="frontchapel.png" class="main-chapel" alt="Main Chapel">
+        <p style="font-style: italic; color: #777;">Our chapel provides a peaceful atmosphere for family and guests.</p>
+
+        <div class="floorplan-card">
+            <h4>INTERACTIVE FLOORPLAN</h4>
+            <p><small style="letter-spacing: 1px; color: #999;">CLICK AREAS TO EXPLORE</small></p>
+            <img src="CHAPEL-FP.jpg" usemap="#chapelmap" style="width: 100%;">
+            <map name="chapelmap">
+                <area shape="rect" coords="313, 28, 885, 972" alt="Interior" href="CHAPELROOM.html" title="Main Chapel Interior">
+                <area shape="poly" coords="24, 26, 24, 456, 146, 456, 146, 224, 292, 224, 294, 26" alt="Bedroom" href="BEDROOM.html" title="Bedroom">
+                <area shape="rect" coords="162, 240, 296, 364" alt="Toilet" href="TOILET.html" title="Toilet">
+                <area shape="rect" coords="26, 476, 292, 972" alt="Caskets" href="CASKETS.html" title="Caskets">
+            </map>
+        </div>
+    </div>
+
+    <div class="footer-info">
+        <h2 style="font-size: 28px; letter-spacing: 2px;">YOUR COMFORT IS OUR PRIORITY</h2>
+        <div class="footer-nav">
+            <a href="Index.html">HOME</a>
+            <a href="SERVICES.html">SERVICES</a>
+            <a href="CASKETS.html">CASKETS</a>
+            <a href="CHAPEL.html">CHAPEL</a>
+            <a href="ABOUT.html">ABOUT</a>
+            <a href="CONTACT.html">CONTACT</a>
+        </div>
+        <p style="font-size: 14px; font-weight: bold; margin-top: 30px;">HOLYLIFE FUNERAL SERVICES</p>
+    </div>
+
+</body>
+</html>
